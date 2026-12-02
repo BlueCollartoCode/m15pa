@@ -5,9 +5,7 @@
 
 package edu.cop3330c.bookmanager;
 
-import java.io.Serializable;
-
-public class Book implements Serializable {
+public class Book {
 
     private Long id;
     private String title;
